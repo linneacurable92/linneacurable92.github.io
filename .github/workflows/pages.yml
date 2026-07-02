@@ -33,8 +33,8 @@ jobs:
                   s = p.read_text(encoding='utf-8')
               except (OSError, UnicodeDecodeError):
                   continue
-              s2 = s.replace('<!-- 8b0ee6a288f026d737240ad5ed061751fe4d -->', gm)
-              s2 = s2.replace('<!-- 1cc20ea26ebd778feda7715aba837c644b573cbb -->', bm)
+              s2 = s.replace('<!-- 2a8fbdfc0d73fc05a297 -->', gm)
+              s2 = s2.replace('<!-- 9dd9717ffc6df44922 -->', bm)
               if s2 != s:
                   p.write_text(s2, encoding='utf-8')
                   count += 1
